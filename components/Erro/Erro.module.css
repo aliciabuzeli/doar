@@ -1,0 +1,37 @@
+/*<link rel="preconnect" href="https://fonts.googleapis.com">*/
+/*<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>*/
+/*<link href="https://fonts.googleapis.com/css2?family=Playwrite+US+Trad:wght@100..400&display=swap" rel="stylesheet">*/
+
+.logo {
+    color: #f28c28;
+    /*font-style:;*/
+    justify-items: center;
+    margin: 0;
+    text-align: center;
+    font-size: 40px;
+}
+
+.text {
+    font-size: 35px;
+    color: #9A9A9A;
+}
+
+.titulo {
+    color: #f28c28;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.descricao {
+    max-width: 400px;
+}
+
+.botao {
+    color: #f28c28;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.botao:hover {
+    text-decoration: underline;
+}
